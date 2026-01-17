@@ -1,0 +1,29 @@
+## LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.blg
+*.bbl
+*.brf
+*.run.xml
+*.tex
+
+## LaTeX intermediate directories
+_build/
+_build-*/
+
+## Editor/tmp files
+*~
+*.swp
+.DS_Store
+Thumbs.db
+
+## Project metadata
+.vscode/
+.idea/

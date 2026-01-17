@@ -1,0 +1,44 @@
+%% Package mathutil: Evenmore math utilities ...
+%% Copyright (C) 2025 Shiphrah Rowlands
+%%
+%% This work may be distributed and/or modified under the conditions
+%% of the LaTeX Project Public License, either version 1.3c of this
+%% license or (at your option) any later version. The latest version
+%% of this license is in
+%%    http://www.latex-project.org/lppl.txt
+%% and version 1.3c or later is part of all distributions of LaTeX
+%% version 2008 or later.
+%%
+%% This work has the LPPL maintenance status `author-maintained'.
+%%
+%% The Current Maintainer of this work is Shiphrah Rowlands
+%%    <shiphrah (at) gmx (dot) de>
+%%
+%% This work consists of the file moremath.sty only.
+\NeedsTeXFormat{LaTeX2e}[2024/06/01]
+\ProvidesPackage{mathutil}[2025/01/17]
+
+\RequirePackage{mathtools}
+
+
+\newcommand{\avg}[1]{\left\langle #1 \right\rangle}
+\newcommand{\defeq}{\vcentcolon=}
+\newcommand{\eqdef}{=\vcentcolon}
+\newcommand{\angstrom}{\mbox{\normalfont\AA}}
+
+
+\NewDocumentEnvironment{alignl}{b}{%
+  \begin{align*}
+  \refstepcounter{equation} #1 \tag{\theequation}
+  \end{align*}
+}{\ignorespacesafterend}
+
+
+%% End of mathutil.sty
+
+%% Plans: 
+%% And with double underlines.
+%% Alignment inbetween the multline environment.
+
+
+
